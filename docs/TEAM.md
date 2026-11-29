@@ -1,4 +1,4 @@
-﻿# Kubits Team — Contributions & Collaboration Notes
+﻿# Qubies Team — Contributions & Collaboration Notes
 
 > **Note on Collaboration & Repository Activity:** We worked on this project together both in person and online, and each of us completed our assigned parts. Since we relied heavily on AI coding and writing tools whose subscriptions were linked to Zeyad's account, all repository commits were pushed from his GitHub.
 
@@ -6,7 +6,7 @@
 
 | Team | Shared Decisions & Setup |
 | :--- | :--- |
-| **Kubits Team**<br>*(Zeyad, Omar & Youssef)* | • Selected the radio pulsar dataset together after reviewing several candidate scientific problems (`data_cache/htru2.csv`, `DATA_LICENSE.md`).<br>• Decided on the overall project structure, experiment workflow, and fair comparison rules between quantum and classical models (`run_all.py`, `src/config.py`). |
+| **Qubies Team**<br>*(Zeyad, Omar & Youssef)* | • Selected the radio pulsar dataset together after reviewing several candidate scientific problems (`data_cache/htru2.csv`, `DATA_LICENSE.md`).<br>• Decided on the overall project structure, experiment workflow, and fair comparison rules between quantum and classical models (`run_all.py`, `src/config.py`). |
 
 ## Individual Contributions
 
