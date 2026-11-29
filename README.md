@@ -1,15 +1,15 @@
 <div align="center">
 
-<samp>Q // HORIZON 2026 &nbsp;·&nbsp; KUBITS TEAM: Zeyad Mohamed Nada, Omar Eslam, Youssef Sallam</samp>
+<samp>Q // HORIZON 2026 &nbsp;·&nbsp; QUBIES TEAM: Zeyad Mohamed Nada, Omar Eslam, Youssef Sallam</samp>
 
 # Pulsar Signal Classification<br><sub>Variational Circuits & Quantum Kernels vs. Classical Baselines</sub>
 
 <p>
   <a href="https://zeyadmsn07.github.io/qhorizon-2026/"><kbd>&nbsp;Interactive Landing Page ?&nbsp;</kbd></a>
   &nbsp;&nbsp;
-  <a href="docs/QHorizon_Pulsar_Classification_Report_Kubits.pdf"><kbd>&nbsp;Final 4-Page Report (PDF)&nbsp;</kbd></a>
+  <a href="docs/QHorizon_Pulsar_Classification_Report_Qubies.pdf"><kbd>&nbsp;Final 4-Page Report (PDF)&nbsp;</kbd></a>
   &nbsp;&nbsp;
-  <a href="docs/QHorizon2026_Presentation_Slides_Kubits.pptx"><kbd>&nbsp;Presentation Slides (PPTX)&nbsp;</kbd></a>
+  <a href="docs/QHorizon2026_Presentation_Slides_Qubies.pptx"><kbd>&nbsp;Presentation Slides (PPTX)&nbsp;</kbd></a>
   &nbsp;&nbsp;
   <a href="Q_Horizon_Benchmark.ipynb"><kbd>&nbsp;Benchmark Notebook&nbsp;</kbd></a>
 </p>
@@ -185,4 +185,4 @@ The figures below show the kernel analysis and the `ConcentricShell-8D` results:
 
 - **Dataset:** UCI HTRU2 Pulsar Candidate Dataset (ID `372`), R. J. Lyon et al. (2016), *MNRAS* 459(1), 1104–1123 (`DOI: 10.24432/C5DK6R`, CC BY 4.0; [`DATA_LICENSE.md`](DATA_LICENSE.md)).
 - **Stack & AI Log:** **PennyLane** (`default.qubit`), **PyTorch**, and **scikit-learn**. AI assistance and human verification are logged in [`AI_USAGE_LOG.md`](AI_USAGE_LOG.md).
-- **Team:** **Kubits Team** — Zeyad Mohamed Nada, Omar Eslam, and Youssef Sallam ([`docs/TEAM.md`](docs/TEAM.md)).
+- **Team:** **Qubies Team** — Zeyad Mohamed Nada, Omar Eslam, and Youssef Sallam ([`docs/TEAM.md`](docs/TEAM.md)).
