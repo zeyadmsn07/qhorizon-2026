@@ -5,7 +5,7 @@
 # Pulsar Signal Classification<br><sub>Variational Circuits & Quantum Kernels vs. Classical Baselines</sub>
 
 <p>
-  <a href="https://zeyadmsn07.github.io/qhorizon-2026/"><kbd>&nbsp;Interactive Landing Page ?&nbsp;</kbd></a>
+  <a href="https://zeyadmsn07.github.io/qhorizon-2026/"><kbd>&nbsp;Interactive Landing Page&nbsp;</kbd></a>
   &nbsp;&nbsp;
   <a href="docs/QHorizon_Pulsar_Classification_Report_Qubies.pdf"><kbd>&nbsp;Final 4-Page Report (PDF)&nbsp;</kbd></a>
   &nbsp;&nbsp;
