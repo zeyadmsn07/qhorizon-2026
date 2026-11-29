@@ -1,4 +1,4 @@
-# Kubits Team - AI Usage Log
+# Qubies Team - AI Usage Log
 
 > **A quick note from our team:** We worked on this project together in person and online, with each of us taking care of our assigned parts (see [`docs/TEAM.md`](docs/TEAM.md)). We used AI tools a lot to search the repo, write and refactor code, run checks, and fix issues across iterations, but we made the calls on the experiments and verified every result against our raw files. All AI sessions and GitHub commits ran on Zeyad's account since our subscriptions were linked there.
 
